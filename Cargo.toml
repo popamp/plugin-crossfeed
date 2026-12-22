@@ -1,7 +1,7 @@
 [package]
 name = "popamp-plugin-crossfeed"
 description = "Crossfeed for Popamp: stereo on headphones without the sound inside your head"
-version = "1.0.0"
+version = "2.0.0"
 edition = "2021"
 rust-version = "1.89"
 authors = ["Gunyakov <web@gunyakov.pro>"]
@@ -15,7 +15,7 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 extism-pdk = "1.4"
-popamp-plugin-api = { git = "https://github.com/popamp/popamp-plugin-api", branch = "main" }
+popamp-plugin-api = { git = "https://github.com/popamp/popamp-plugin-api", branch = "api-2" }
 
 [profile.release]
 # It runs on every block of sound: fast beats small.
