@@ -181,15 +181,16 @@ dependencies = [
 
 [[package]]
 name = "popamp-plugin-api"
-version = "1.0.0"
-source = "git+https://github.com/popamp/popamp-plugin-api?branch=main#30205b65bb307a6f2efdb4976c6547ab0865aa71"
+version = "2.0.0"
+source = "git+https://github.com/popamp/popamp-plugin-api?branch=main#1f15a65b7f2b0b2e23e63ad412310319f336225f"
 dependencies = [
  "serde",
+ "serde_json",
 ]
 
 [[package]]
 name = "popamp-plugin-crossfeed"
-version = "1.0.0"
+version = "2.0.0"
 dependencies = [
  "extism-pdk",
  "popamp-plugin-api",

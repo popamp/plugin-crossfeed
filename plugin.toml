@@ -1,7 +1,7 @@
 id = "crossfeed"
 name = "Crossfeed"
-version = "1.0.0"
-api = "1.0"
+version = "2.0.0"
+api = "2.0"
 kind = "dsp"
 description = "For headphones: mixes a little of each channel, low-passed, into the other, as a room would."
 
